@@ -37,11 +37,13 @@ services:
 2. Configure `config.json` for your streaming scenes
 3. Start the container
 
-Configuration details: [NOALBS Documentation](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching)
+Configuration details:
+[NOALBS Documentation](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching)
 
 ## What is NOALBS?
 
 NOALBS monitors your RTMP/SRT stream bitrate and automatically switches between OBS scenes:
+
 - **Live**: Good connection
 - **Low Bitrate**: Weak connection
 - **Offline/BRB**: No connection
@@ -60,11 +62,11 @@ MIT License
 
 ---
 
-# NOALBS Docker (Deutsch)
+## NOALBS Docker (Deutsch)
 
 Docker-Container für NOALBS (nginx-obs-automatic-low-bitrate-switching) auf Basis von Alpine Linux.
 
-## Features
+### Features
 
 - Multi-Stage Build für minimale Image-Größe
 - Statisch kompiliertes Binary
@@ -72,7 +74,7 @@ Docker-Container für NOALBS (nginx-obs-automatic-low-bitrate-switching) auf Bas
 - Automatische Szenenwechsel in OBS bei Verbindungsproblemen
 - Support für NGINX RTMP, SRT und MediaMTX Stats
 
-## Schnellstart
+### Schnellstart
 
 ```bash
 docker build -t noalbs-docker .
@@ -93,29 +95,31 @@ services:
     restart: unless-stopped
 ```
 
-## Konfiguration
+### Konfiguration
 
 1. `.env` mit deinen Credentials anpassen
 2. `config.json` für deine Streaming-Szenen konfigurieren
 3. Container starten
 
-Details zur Konfiguration: [NOALBS Dokumentation](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching)
+Details zur Konfiguration:
+[NOALBS Dokumentation](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching)
 
-## Was ist NOALBS?
+### Was ist NOALBS?
 
 NOALBS überwacht die Bitrate deines RTMP/SRT-Streams und wechselt automatisch zwischen OBS-Szenen:
+
 - **Live**: Gute Verbindung
 - **Low Bitrate**: Schwache Verbindung
 - **Offline/BRB**: Keine Verbindung
 
 Ideal für IRL-Streaming mit mobiler Internetverbindung.
 
-## Build-Details
+### Build-Details
 
 - Base Image: `alexanderwagnerdev/alpine:builder` & `alexanderwagnerdev/alpine:latest`
 - NOALBS Version: v2.16.1
 - Rust/Cargo Build mit statischem Linking
 
-## Lizenz
+### Lizenz
 
 MIT License
